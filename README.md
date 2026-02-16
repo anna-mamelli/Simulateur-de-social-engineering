@@ -40,18 +40,6 @@ Plateforme éducative interactive qui teste la vulnérabilité des utilisateurs 
 - Animations et feedback visuels
 - Expérience utilisateur soignée
 
-## 📁 Structure du projet
-
-```
-social-engineering-simulator/
-├── index.html          # Page principale
-├── styles.css          # Styles et design
-├── scenarios.js        # Base de données des scénarios
-├── analysis.js         # Moteur d'analyse psychologique
-├── app.js             # Logique principale de l'application
-└── README.md          # Documentation
-```
-
 ## 🚀 Installation et utilisation
 
 ### Utilisation locale simple
@@ -62,7 +50,7 @@ social-engineering-simulator/
 
 ### Déploiement en ligne
 
-**Option 1 : GitHub Pages**
+**GitHub Pages**
 ```bash
 # Créer un repo GitHub
 git init
@@ -72,20 +60,6 @@ git branch -M main
 git remote add origin https://github.com/votre-username/social-engineering-sim.git
 git push -u origin main
 
-# Activer GitHub Pages dans Settings > Pages > Source: main branch
-# URL : https://votre-username.github.io/social-engineering-sim/
-```
-
-**Option 2 : Netlify**
-1. Créer un compte sur netlify.com
-2. Glisser-déposer le dossier du projet
-3. Site déployé en quelques secondes
-
-**Option 3 : Vercel**
-```bash
-npm install -g vercel
-vercel deploy
-```
 
 ## 🎨 Personnalisation
 
@@ -228,22 +202,6 @@ Le simulateur permet de mesurer :
 - **Verizon Data Breach Investigations Report** (2024)
 - **FBI IC3 Report** - Statistiques sur le Business Email Compromise
 - **SANS Security Awareness Report**
-
-## 💡 Valeur ajoutée pour ton portfolio
-
-### Différenciation professionnelle
-- **Position unique** : Neuropsychologue → Cybersécurité
-- Démontre la compréhension du "human factor" (95% des incidents)
-- Expertise en analyse comportementale appliquée à la sécurité
-
-### Compétences techniques démontrées
-- Développement web frontend (HTML/CSS/JavaScript)
-- UX/UI design avec focus accessibilité
-- Architecture logicielle (MVC pattern)
-- Data visualization (graphiques radar)
-
-### Storytelling en entretien
-*"En tant que neuropsychologue, j'ai compris que la cybersécurité est avant tout un problème humain. J'ai créé ce simulateur pour transformer ma connaissance des biais cognitifs en outil concret de formation. Il ne teste pas la technique, mais la psychologie - ce qui fait la vraie différence en social engineering."*
 
 ## 📞 Contact et contribution
 
