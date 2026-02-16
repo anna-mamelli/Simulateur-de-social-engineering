@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulateur de Social Engineering</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Page d'accueil -->
+        <div id="home-page" class="page active">
+            <div class="hero">
+                <h1>🎭 Simulateur de Social Engineering</h1>
+                <p class="subtitle">Testez votre vulnérabilité aux techniques de manipulation psychologique</p>
+                <div class="intro-text">
+                    <p>95% des cyberattaques exploitent l'humain, pas la technologie.</p>
+                    <p>Seriez-vous capable de détecter une attaque de social engineering ?</p>
+                    <p><strong>Découvrez vos vulnérabilités psychologiques et apprenez à vous protéger.</strong></p>
+                </div>
+                <button onclick="app.startSimulation()" class="btn-primary">Commencer l'évaluation</button>
+                <div class="info-box">
+                    <p>📊 8 scénarios réalistes • ⏱️ 15-20 minutes • 🧠 Analyse psychologique personnalisée</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page scénario -->
+        <div id="scenario-page" class="page">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+                <span id="progress-text">Scénario 1/8</span>
+            </div>
+
+            <div class="scenario-container">
+                <div class="scenario-category" id="scenario-category"></div>
+                <h2 id="scenario-title"></h2>
+                
+                <div class="scenario-context">
+                    <div class="context-image" id="scenario-image"></div>
+                    <p id="scenario-description"></p>
+                    <div class="subtle-clues" id="subtle-clues"></div>
+                </div>
+
+                <div class="choices-container" id="choices-container"></div>
+            </div>
+        </div>
+
+        <!-- Page analyse -->
+        <div id="analysis-page" class="page">
+            <div class="analysis-container">
+                <div class="result-icon" id="result-icon"></div>
+                <h2 id="analysis-title"></h2>
+                
+                <div class="analysis-content">
+                    <div class="analysis-section">
+                        <h3>🧠 Analyse psychologique</h3>
+                        <p id="analysis-explanation"></p>
+                    </div>
+
+                    <div class="analysis-section" id="bias-section">
+                        <h3>⚠️ Biais cognitifs exploités</h3>
+                        <div id="bias-list"></div>
+                    </div>
+
+                    <div class="analysis-section">
+                        <h3>💡 Conseil de sécurité</h3>
+                        <p id="analysis-advice"></p>
+                    </div>
+
+                    <div class="analysis-section debriefing">
+                        <h3>📚 En savoir plus</h3>
+                        <p id="debriefing-technique"></p>
+                        <p id="debriefing-stats"></p>
+                    </div>
+                </div>
+
+                <button onclick="app.nextScenario()" class="btn-primary" id="next-btn">Scénario suivant</button>
+            </div>
+        </div>
+
+        <!-- Page rapport final -->
+        <div id="report-page" class="page">
+            <div class="report-container">
+                <h1>📊 Votre Profil de Vulnérabilité</h1>
+                
+                <div class="overall-score">
+                    <div class="score-circle">
+                        <span id="overall-score">0</span>
+                        <span class="score-label">/100</span>
+                    </div>
+                    <p id="score-interpretation"></p>
+                </div>
+
+                <div class="radar-chart-container">
+                    <h3>Votre sensibilité aux différents biais</h3>
+                    <canvas id="radar-chart"></canvas>
+                </div>
+
+                <div class="vulnerability-details">
+                    <h3>🎯 Vos principales vulnérabilités</h3>
+                    <div id="vulnerability-list"></div>
+                </div>
+
+                <div class="recommendations">
+                    <h3>💪 Plan d'action personnalisé</h3>
+                    <div id="recommendations-list"></div>
+                </div>
+
+                <div class="action-buttons">
+                    <button onclick="app.restart()" class="btn-secondary">Recommencer</button>
+                    <button onclick="app.shareResults()" class="btn-primary">Partager mes résultats</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/scenarios.js"></script>
+    <script src="/js/analysis.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
