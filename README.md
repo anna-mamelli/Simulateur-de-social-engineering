@@ -40,26 +40,6 @@ Plateforme éducative interactive qui teste la vulnérabilité des utilisateurs 
 - Animations et feedback visuels
 - Expérience utilisateur soignée
 
-## 🚀 Installation et utilisation
-
-### Utilisation locale simple
-
-1. Télécharger tous les fichiers dans un même dossier
-2. Ouvrir `index.html` dans un navigateur moderne (Chrome, Firefox, Safari, Edge)
-3. Aucun serveur web nécessaire pour la version actuelle
-
-### Déploiement en ligne
-
-**GitHub Pages**
-```bash
-# Créer un repo GitHub
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/votre-username/social-engineering-sim.git
-git push -u origin main
-
 
 ## 🎨 Personnalisation
 
@@ -220,5 +200,4 @@ MIT License - Libre d'utilisation, modification et distribution.
 
 ---
 
-**Créé par Anna** - Neuropsychologue en transition vers la cybersécurité  
-*"La meilleure défense contre le social engineering, c'est comprendre notre propre psychologie."*
+**Créé par Anna** - Neuropsychologue en transition vers la cybersécurité
